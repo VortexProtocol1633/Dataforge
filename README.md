@@ -1,9 +1,21 @@
 # DataForge
 
+[![Live demo](https://img.shields.io/badge/demo-GitHub%20Pages-4f46e5)](https://vortexprotocol1633.github.io/Dataforge/)
+[![License](https://img.shields.io/github/license/VortexProtocol1633/Dataforge)](LICENSE)
+[![Open issues](https://img.shields.io/github/issues/VortexProtocol1633/Dataforge)](https://github.com/VortexProtocol1633/Dataforge/issues)
+
 A **custom database & table management web app**: users create independent,
 spreadsheet-like tables, enrich them with typed columns and Excel-style formulas, generate
 forms and charts from the data, and import/export files — wrapped in a modern
 **glassmorphic UI with light/dark mode**.
+
+<p align="center">
+  <img src="public/assets/logo.svg" alt="DataForge logo" width="72">
+</p>
+
+<p align="center">
+  <img src="public/assets/help/dashboard.png" alt="DataForge dashboard showing the Inventory and Sales log demo tables" width="800">
+</p>
 
 The app is a **pure static website — HTML, CSS and vanilla JS, no build step**
 and no backend required. It runs anywhere a static server can serve it (VS
@@ -344,3 +356,9 @@ Built and verified: backend REST suite (38 checks) + headless-Chrome UI suite
 (34 checks, no uncaught page errors) + import-pipeline suite (14 checks
 covering .docx tables, paragraph documents, text PDFs and OCR scans;
 `npm run test:import`, `RUN_OCR=1` for the OCR leg).
+
+## Contributing
+
+Bug reports, feature ideas and pull requests are welcome. Please include
+reproducible steps and avoid attaching real or sensitive user data. See
+[CONTRIBUTING.md](CONTRIBUTING.md) for local setup and validation guidance.
